@@ -1,0 +1,117 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CEFET-MG</title>
+
+    <link rel="stylesheet" href="{% static 'cursos/css/style.css' %}">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <div class="logo">
+            <h1>CEFET-MG</h1>
+        </div>
+
+        <nav class="menu">
+            <ul>
+
+                <li>
+                    <a href="/">Quem Somos</a>
+                </li>
+
+                <li>
+                    <a href="/edificacoes/">Edificações</a>
+                </li>
+
+                <li>
+                    <a href="/informatica/">Informática</a>
+                </li>
+
+                <li>
+                    <a href="/mecatronica/">Mecatrônica</a>
+                </li>
+
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!-- IMAGEM PRINCIPAL -->
+        <section class="imagem-principal">
+
+            <img src="{% static 'cursos/imagens/cefet.jpg' %}" alt="CEFET-MG">
+
+        </section>
+
+        <!-- TEXTO SOBRE O CEFET -->
+        <section class="sobre">
+
+            <div class="texto-sobre">
+
+                <h2>O que é o CEFET-MG?</h2>
+
+                <p>
+                    O Centro Federal de Educação Tecnológica de Minas Gerais
+                    (CEFET-MG) é uma instituição pública federal reconhecida
+                    pela excelência no ensino técnico e tecnológico.
+                </p>
+
+                <p>
+                    O CEFET oferece cursos técnicos integrados ao ensino médio,
+                    graduação, pós-graduação e diversos projetos de pesquisa
+                    e extensão.
+                </p>
+
+                <p>
+                    Entre os cursos técnicos mais procurados estão:
+                    Informática, Edificações e Mecatrônica, áreas que
+                    preparam os estudantes para o mercado de trabalho
+                    e para universidades.
+                </p>
+
+                <p>
+                    Além das aulas, os alunos podem participar de
+                    olimpíadas científicas, monitorias, estágios,
+                    iniciação científica e projetos tecnológicos.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- VÍDEO -->
+        <section class="video-section">
+
+            <h2>Conheça o CEFET-MG</h2>
+
+            <div class="video-container">
+
+                <video controls>
+
+                    <source src="{% static 'cursos/videos/cefet.mp4' %}" type="video/mp4">
+
+                    Seu navegador não suporta vídeos.
+
+                </video>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="{% static 'cursos/js/script.js' %}"></script>
+
+</body>
+
+</html>

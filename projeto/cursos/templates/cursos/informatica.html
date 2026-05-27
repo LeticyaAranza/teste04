@@ -1,0 +1,65 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Informática</title>
+
+    <link rel="stylesheet" href="{% static 'cursos/css/style.css' %}">
+</head>
+
+<body>
+
+<header>
+
+    <nav>
+
+        <ul>
+
+            <li>
+                <a href="/">Quem Somos</a>
+            </li>
+
+            <li>
+                <a href="/edificacoes/">Edificações</a>
+            </li>
+
+            <li>
+                <a href="/informatica/">Informática</a>
+            </li>
+
+            <li>
+                <a href="/mecatronica/">Mecatrônica</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+<section class="pagina-curso">
+
+    <img src="{% static 'cursos/imagens/informatica.jpg' %}" alt="Informática">
+
+    <div>
+
+        <h1>Curso de Informática</h1>
+
+        <p>
+            O curso de Informática ensina programação,
+            banco de dados, desenvolvimento web,
+            redes e lógica computacional.
+        </p>
+
+    </div>
+
+</section>
+
+</body>
+
+</html>
